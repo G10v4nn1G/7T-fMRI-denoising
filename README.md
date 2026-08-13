@@ -159,9 +159,7 @@ Adjust the path variables at the top of each script to match your local setup.
 
 ## Notes on tissue masks
 
-CSF masks from CAT12 segmentation were manually edited in FSLeyes to remove border voxels that were poorly coregistered to the fMRI space, particularly near the brain edge and the interhemispheric fissure. WM and GM masks were used without manual editing (threshold 0.99 and subject-specific thresholds, respectively).
-
-All tissue masks are coregistered to the 265th volume of session 1 (epi1) and are used for all three sessions, since all sessions are realigned to this reference volume.
+CSF, WM and GM maps from CAT12 were thresholded at 0.9. All tissue masks were coregistered to the 265th volume of the first session (epi1) and applied to all three sessions, since all sessions were realigned to this reference volume.
 
 ---
 
