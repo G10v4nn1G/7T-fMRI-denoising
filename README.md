@@ -4,7 +4,6 @@ Code used in the study:
 
 **"Comparison of denoising techniques in ultra-high field fMRI data and their effect on different brain tissues"**  
 Giovanni Giulietti, Maria Guidi, Harald E. Möller, David G. Norris, and Federico Giove  
-LIFE – IRCCS Santa Lucia Foundation, Rome, Italy
 
 ---
 
