@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite the associated paper."
+title: "Comparison of denoising techniques in ultra-high field fMRI data and their effect on different brain tissues"
+authors:
+  - family-names: Giulietti
+    given-names: Giovanni
+    affiliation: "LIFE – IRCCS Santa Lucia Foundation, Rome, Italy"
+  - family-names: Guidi
+    given-names: Maria
+  - family-names: Möller
+    given-names: Harald E.
+  - family-names: Norris
+    given-names: David G.
+  - family-names: Giove
+    given-names: Federico
+repository-code: "https://github.com/G10v4nn1G/7T-fMRI-denoising"
+license: MIT
+date-released: 2026-08-13
+keywords:
+  - fMRI
+  - 7T MRI
+  - NORDIC
+  - aCompCor
+  - RETROICOR
+  - denoising
+  - tSNR
+  - DVARS
