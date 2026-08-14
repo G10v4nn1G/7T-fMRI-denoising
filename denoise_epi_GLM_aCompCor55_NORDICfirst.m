@@ -15,9 +15,7 @@
 % regressors (using the 'confounds' option of fmri_compcor) to maximise
 % independence among regressors in the design matrix.
 %
-% CSF masks used for aCompCor were manually edited to remove border voxels
-% that were poorly coregistered to the fMRI space (see Methods).
-% WM masks from CAT12 segmentation were used without editing (threshold 0.99).
+% Tissues masks from CAT12 segmentation were thresholded at 0.9.
 %
 % The temporal mean is restored to the GLM residual to allow standard
 % tSNR computation (mean/std). GLM statistics (beta, p-value, t-statistic)
@@ -96,8 +94,8 @@ for k = 1:num_subj
 
         % All three fMRI sessions are coregistered to the 265th volume of epi1,
         % so the same tissue masks are used for all sessions.
-        ROI1_aCOMPCOR = 'CSF_mask_manually_edited.nii.gz';  % manually edited CSF mask
-        ROI2_aCOMPCOR = 'WM_mask_thr099.nii.gz';            % CAT12 WM mask, threshold 0.99
+        ROI1_aCOMPCOR = 'CSF_mask.nii.gz'; 
+        ROI2_aCOMPCOR = 'WM_mask.nii.gz';            % CAT12 WM mask, threshold 0.9
         rois = {ROI1_aCOMPCOR, ROI2_aCOMPCOR};
 
         dime = [5 5]; % aCompCor 5+5: 5 PCA components from CSF, 5 from WM
