@@ -27,7 +27,7 @@ Spatial distribution of noise regressors assessed via voxel-wise t-statistic map
 
 Dataset: 7 healthy subjects, resting-state 7T fMRI, 3 sessions × 540 volumes each.  
 Acquisition: Siemens MAGNETOM 7T, 3D-EPI, slab over left primary motor cortex (M1 hand-knob).  
-Physiological signals: BIOPAC (cardiac, respiratory, fMRI trigger at 1 kHz) and Siemens scanner (~50 Hz).
+Physiological signals: BIOPAC (cardiac, respiratory, fMRI trigger at 1 kHz) and Siemens scanner (50 Hz).
 
 **Data are not included in this repository** (subject to data-sharing agreement).
 
